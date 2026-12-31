@@ -299,7 +299,8 @@ body[data-n="8"] .site-name,body[data-n="9"] .site-name{font-family:IT,Helvetica
 body[data-n="8"] .site-name{font-style:italic}
 body[data-n="8"] .footer-name,body[data-n="9"] .footer-name{font-weight:400!important;letter-spacing:0}
 body[data-n="8"] .footer-name{font-style:italic}
-/* lilac on the cv page: 1 footer text, 2 footer block, 3 footer text and one spot */
-body[data-t=night][data-f="1"] .site-footer,body[data-t=night][data-f="3"] .site-footer{--lilac:#dccdf3}
-body[data-t=night][data-f="2"] .site-footer{--ink:#111;border-top-color:#111;background:radial-gradient(60% 150% at 30% 120%,#8c79b8,#8c79b800 100%),radial-gradient(40% 130% at 95% -10%,#a08fc9,#a08fc900 100%),radial-gradient(35% 120% at 0 0,#f8f0ff,#f8f0ff00 100%),#d9c8f4}
-body[data-t=night][data-f="3"] #spots i:nth-child(2){--c:#65549a}
+/* footers stay black; their text takes the colour of the page */
+body[data-t=mauve] .site-footer{--lilac:#ecd2d7}
+body[data-t=lilac] .site-footer{--lilac:#dccdf3}
+/* one lilac spot on the cv page */
+body[data-s="1"][data-t=night] #spots i:nth-child(2){--c:#65549a}
