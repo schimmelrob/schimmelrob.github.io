@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" style="background:#171213">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cv. | dr. robin schimmelpfennig</title>
+<meta name="description" content="Curriculum vitae of Robin Schimmelpfennig.">
+<link rel="canonical" href="https://www.robinschimmelpfennig.com/pagecv">
+<meta property="og:title" content="cv. | dr. robin schimmelpfennig">
+<meta property="og:description" content="Curriculum vitae of Robin Schimmelpfennig.">
+<meta property="og:url" content="https://www.robinschimmelpfennig.com/pagecv">
+<meta property="og:image" content="https://www.robinschimmelpfennig.com/images/robin-schimmelpfennig.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-t="night" data-l="0" data-n="7" data-s="1">
+<div id="spots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="site-header">
+  <a class="site-name" href="index.html">dr. robin schimmelpfennig</a>
+  <button class="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  <div class="menu" id="menu">
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">home.</a>
+      <a href="research.html">research.</a>
+      <a href="pagecv.html" aria-current="page">cv.</a>
+    </nav>
+  </div>
+</header>
+
+<main id="content">
+<div class="cv">
+  <img src="images/gatos.jpg" width="1350" height="1800" style="object-position:50% 54%" alt="Street mural of two cats with the words Si a los gatos, no a los fachos">
+  <div>
+    <h1>You can find my CV <a href="s/Schimmelpfennig_CV_Website_Nov.pdf">here</a>.</h1>
+    <p class="role">But I also do fun stuff that does not include research.</p>
+    <p class="role">For example, I:</p>
+    <ul>
+      <li>wonder why my rock climbing seems to be eternally stuck at the same grade.</li>
+      <li>feel like Magnus Carlsen after two chess-wins in a row.</li>
+      <li>think that splitboarding is faster than ski touring.</li>
+      <li>try to have the dry fly hook a trout instead of my own neck.</li>
+      <li>simulate the perfect rising time for my sourdough bread.</li>
+      <li>root for Hamburger SV despite their apparent lack of everything.</li>
+      <li>can’t stop looking out for mushrooms during a hike in the forest.</li>
+    </ul>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div>
+    <p class="footer-name">robin schimmelpfennig.</p>
+    <p>For collaborations, speaking, or consulting engagements, please contact me directly at <a href="mailto:schimmelpfennig@mpib-berlin.mpg.de">schimmelpfennig@mpib-berlin.mpg.de</a></p>
+    <p class="links"><a href="https://scholar.google.com/citations?user=8GjjrpcAAAAJ">Google Scholar</a> <a href="https://www.linkedin.com/in/robin-schimmelpfennig-0763b6102/">LinkedIn</a> <a href="https://twitter.com/schimmelrob">Twitter (X)</a></p>
+  </div>
+  <div class="imprint" id="imprint">
+    <p><strong>Imprint (Impressum)</strong></p>
+    <p>Information according to § 5 DDG and responsible for the content according to § 18 para. 2 MStV: Robin Schimmelpfennig, Max Planck Institute for Human Development, Lentzeallee 94, 14195 Berlin, Germany. Email: <a href="mailto:schimmelpfennig@mpib-berlin.mpg.de">schimmelpfennig@mpib-berlin.mpg.de</a></p>
+    <details id="privacy">
+      <summary>Privacy (Datenschutz)</summary>
+      <p>Robin Schimmelpfennig (contact above) is responsible for this website. It sets no cookies, uses no analytics and loads nothing from third parties.</p>
+      <p>The site is hosted on GitHub Pages by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you visit, GitHub logs and stores your IP address for security purposes. I have no access to these logs. The legal basis is Art. 6 (1) (f) GDPR, the legitimate interest in running the site securely and reliably. Data may be transferred to the USA. Details, including storage periods and transfer safeguards, are in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+      <p>If you email me, I use your address and message only to reply (Art. 6 (1) (f) GDPR) and delete them when they are no longer needed.</p>
+      <p>You have the right to access, correction, deletion, restriction and data portability, and the right to object to the processing. You can also complain to a supervisory authority, for example the Berlin Commissioner for Data Protection and Freedom of Information.</p>
+    </details>
+  </div>
+</footer>
+
+<script>
+  const top_ = document.querySelector(".site-header"), button = document.querySelector(".menu-button");
+  const setMenu = open => { top_.classList.toggle("open", open); button.setAttribute("aria-expanded", open); };
+  button.addEventListener("click", () => setMenu(!top_.classList.contains("open")));
+  document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+</script>
+<script src="retype.js"></script>
+</body>
+</html>
