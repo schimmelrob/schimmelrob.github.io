@@ -303,5 +303,3 @@ body[data-n="8"] .footer-name{font-style:italic}
 /* footers stay black; their text takes the colour of the page */
 body[data-t=mauve] .site-footer{--lilac:#ecd2d7}
 body[data-t=lilac] .site-footer,body[data-t=night] .site-footer{--lilac:#dccdf3}
-/* one lilac spot on the cv page */
-body[data-s="1"][data-t=night] #spots i:nth-child(2){--c:#65549a}
