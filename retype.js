@@ -28,5 +28,5 @@ function retype(el, { from = '', speed = 70 } = {}) {
   const seen = new IntersectionObserver(list => list.forEach(e => { if (e.isIntersecting) { seen.unobserve(e.target); retype(e.target, { speed: 95 }); } }), { threshold: 0.6 });
   document.querySelectorAll('.research h2').forEach(h => seen.observe(h));
 }
-/* On phones, tapping a photo shows its natural colours. */
-document.querySelectorAll('.home img, .cv img').forEach(i => i.addEventListener('click', () => { if (!matchMedia('(hover: hover)').matches) i.classList.toggle('nat'); }));
+/* On phones, tapping the cv photo shows its natural colours. */
+document.querySelectorAll('.cv img').forEach(i => i.addEventListener('click', () => { if (!matchMedia('(hover: hover)').matches) i.classList.toggle('nat'); }));

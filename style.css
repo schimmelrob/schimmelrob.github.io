@@ -242,10 +242,11 @@ body[data-t=mauve]{--ground:#b7979d;--base:#b7979d;--mid:#94797f;--deep:#231c1e;
 body[data-t=mix]{--ground:#ba9ca6;--base:#ba9ca6;--mid:#977d86;--deep:#221a28;--glow:#cdb6ee;--lilac:#dccdf3;--tint:grayscale(1) sepia(.45) hue-rotate(222deg) saturate(1.25)}
 body[data-t=mix] #spots i:nth-child(1){--c:#a893c9}
 body[data-t=night]{--ground:#1b1718;--base:#1d1819;--mid:#5a4549;--deep:#0c0a0b;--glow:#3a2c2f;--ink:#eff0de;--link:#eff0de;--line:rgb(239 240 222/.35);--lilac:#eff0de;--tint:grayscale(1) sepia(.35) hue-rotate(300deg) contrast(1.05)}
-.home img,.cv img{filter:var(--tint);transition:filter .6s;border-radius:28px;cursor:pointer}
-.home img.nat,.cv img.nat{filter:none}
+.home img,.cv img{border-radius:28px}
+.cv img{filter:var(--tint);transition:filter .6s;cursor:pointer}
+.cv img.nat{filter:none}
 @media(hover:hover){
-  .home img:hover,.cv img:hover{filter:none}
+  .cv img:hover{filter:none}
 }
 .site-name,h1,h2,.footer-name{font-family:IT,Helvetica,Arial,sans-serif!important;font-weight:700!important;letter-spacing:-.02em}
 h1{font-size:clamp(29px,3.1vw,50px);line-height:1.08}
@@ -301,6 +302,6 @@ body[data-n="8"] .footer-name,body[data-n="9"] .footer-name{font-weight:400!impo
 body[data-n="8"] .footer-name{font-style:italic}
 /* footers stay black; their text takes the colour of the page */
 body[data-t=mauve] .site-footer{--lilac:#ecd2d7}
-body[data-t=lilac] .site-footer{--lilac:#dccdf3}
+body[data-t=lilac] .site-footer,body[data-t=night] .site-footer{--lilac:#dccdf3}
 /* one lilac spot on the cv page */
 body[data-s="1"][data-t=night] #spots i:nth-child(2){--c:#65549a}
