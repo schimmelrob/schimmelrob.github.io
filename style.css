@@ -303,3 +303,9 @@ body[data-n="8"] .footer-name{font-style:italic}
 /* footers stay black; their text takes the colour of the page */
 body[data-t=mauve] .site-footer{--lilac:#ecd2d7}
 body[data-t=lilac] .site-footer,body[data-t=night] .site-footer{--lilac:#dccdf3}
+
+/* final: purple home, purple glow on research, plain black cv */
+body[data-t=glow],body[data-t=black]{--ink:#dccdf3;--link:#dccdf3;--lilac:#dccdf3;--line:rgb(220 205 243/.35);--tint:grayscale(1) sepia(.5) hue-rotate(222deg) saturate(1.3)}
+body[data-t=glow]{--ground:#17141d;--base:#17141d;--mid:#4a3e69;--glow:#2d2642;--deep:#0b0910}
+body[data-t=black]{--ground:#111;--base:#111;--mid:#111;--glow:#111;--deep:#111}
+body[data-t=black] #spots{display:none}
